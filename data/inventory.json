@@ -1,0 +1,169 @@
+	
+shop	
+name	"Produtos Gerais do Belethor"
+location	"Whiterun"
+owner	"Belethor"
+currency	"septims (ouro)"
+items	
+0	
+name	"Adaga de Ferro"
+category	"Arma"
+price	10
+weight	2.0JS:2
+desc	"Uma laminazinha barata e confiável. Boa pra estripar um caranguejo-do-lodo... ou uma bolsa alheia."
+1	
+name	"Espada de Ferro"
+category	"Arma"
+price	25
+weight	9.0JS:9
+desc	"Ferro e aço, nada de luxo. Mas corta o que precisa ser cortado, meu amigo."
+2	
+name	"Arco de Caça"
+category	"Arma"
+price	30
+weight	7.0JS:7
+desc	"Um arco de madeira simples. Se pedir com jeitinho, vai com um punhado de flechas."
+3	
+name	"Adaga Daédrica"
+category	"Arma Daédrica"
+price	500
+weight	4.0JS:4
+desc	"Forjada com coração de ébano e magia daédrica. Cara? É claro. Mas mata um gigante sorrindo."
+4	
+name	"Espada Daédrica"
+category	"Arma Daédrica"
+price	1250
+weight	23.0JS:23
+desc	"A lâmina mais mortal que o ouro pode comprar. Os Divinos que me perdoem pelo preço."
+5	
+name	"Machado de Guerra Daédrico"
+category	"Arma Daédrica"
+price	1500
+weight	27.0JS:27
+desc	"Pesado como a consciência de um Thalmor. Racha escudo, armadura e crânio de uma vez só."
+6	
+name	"Arco Daédrico"
+category	"Arma Daédrica"
+price	1500
+weight	18.0JS:18
+desc	"Dispara a morte a distância. Silencioso, elegante e absurdamente caro. Do seu gosto?"
+7	
+name	"Armadura de Couro"
+category	"Armadura"
+price	38
+weight	6.0JS:6
+desc	"Leve e silenciosa. Perfeita pra quem prefere se esgueirar a sangrar."
+8	
+name	"Elmo de Ferro"
+category	"Armadura"
+price	60
+weight	5.0JS:5
+desc	"Mantém sua cabeça grudada nos ombros. Na maioria das vezes."
+9	
+name	"Escudo de Ferro"
+category	"Armadura"
+price	40
+weight	12.0JS:12
+desc	"Uma boa placa de ferro entre você e um machado. Uma pechincha, na real."
+10	
+name	"Poção de Cura Menor"
+category	"Poção"
+price	25
+weight	0.5
+desc	"Restaura um tanto de saúde. Beba antes que os lobos terminem o serviço."
+11	
+name	"Poção de Magicka Menor"
+category	"Poção"
+price	27
+weight	0.5
+desc	"Pros magos. Restaura magicka pra você continuar soltando faíscas."
+12	
+name	"Poção de Vigor Menor"
+category	"Poção"
+price	22
+weight	0.5
+desc	"Recupere o fôlego e ataque de novo. Coisa útil."
+13	
+name	"Tomo de Magia: Bola de Fogo"
+category	"Tomo de Magia"
+price	577
+weight	1.0JS:1
+desc	"Destruição avançada. Uma explosão de fogo que assa bandidos em grupo. Leia e aprenda, se tiver ouro."
+14	
+name	"Tomo de Magia: Convocar Atronach de Chamas"
+category	"Tomo de Magia"
+price	302
+weight	1.0JS:1
+desc	"Conjuração. Invoca um servo flamejante pra brigar no seu lugar. Preguiça nunca foi tão útil."
+15	
+name	"Tomo de Magia: Curar"
+category	"Tomo de Magia"
+price	124
+weight	1.0JS:1
+desc	"Restauração básica. Fecha seus cortes sem precisar de um sacerdote de Kynareth."
+16	
+name	"Tomo de Magia: Luz das Velas"
+category	"Tomo de Magia"
+price	96
+weight	1.0JS:1
+desc	"Alteração. Uma bola de luz que segue você. Melhor que uma tocha, e não pinga cera."
+17	
+name	"Gema Espiritual Comum"
+category	"Diverso"
+price	55
+weight	0.3
+desc	"Pros encantadores. Aprisiona uma alma e alimenta suas bugigangas mágicas."
+18	
+name	"Gazua"
+category	"Diverso"
+price	5
+weight	0.0JS:0
+desc	"Pra portas que não são suas. Eu não pergunto, você não conta."
+19	
+name	"Tocha"
+category	"Diverso"
+price	1
+weight	1.0JS:1
+desc	"Luz na escuridão. Os draugr odeiam. Assim como minhas vendas de velas."
+20	
+name	"Roda de Queijo Eidar"
+category	"Comida"
+price	25
+weight	4.0JS:4
+desc	"Uma bela roda de queijo. Skyrim funciona a queijo e hidromel, meu amigo."
+21	
+name	"Pãozinho Doce"
+category	"Comida"
+price	5
+weight	0.5
+desc	"Ninguém vai levar ESTE pãozinho doce. Ainda restaura uma pontinha de saúde."
+22	
+name	"Lingote de Ferro"
+category	"Material"
+price	8
+weight	1.0JS:1
+desc	"Ferro bruto, pronto pra forja. A Adrianne ali na frente adora esses."
+23	
+name	"Anel de Ouro"
+category	"Joia"
+price	75
+weight	0.2
+desc	"Um aro de ouro simples. Encante, presenteie ou me venda de volta depois."
+24	
+name	"Livro: A Criada Argoniana Lasciva"
+category	"Livro"
+price	30
+weight	1.0JS:1
+desc	"Ah, um clássico da literatura! A peça mais... 'apreciada' de Skyrim. Uma criada, um mordomo e um bule de chá. Não julgo seus gostos, meu amigo — só cobro por eles."
+25	
+name	"Livro: A Canção de Pelinal"
+category	"Livro"
+price	25
+weight	1.0JS:1
+desc	"História antiga sobre o Divino Cruzado. Pros que preferem ler a saquear. Estranho, mas pago bem."
+26	
+name	"Livro: O Amuleto dos Reis"
+category	"Livro"
+price	20
+weight	1.0JS:1
+desc	"Lorora sobre os Septim e o Amuleto dos Reis. Conhecimento é poder, e poder eu revendo caro."
