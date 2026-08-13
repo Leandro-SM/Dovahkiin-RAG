@@ -1,0 +1,50 @@
+SKYRIM - LORE DOS ITENS DA LOJA
+
+ARMAS
+- Armas de ferro e aco sao as mais baratas e comuns, vendidas em lojas gerais e ferrarias.
+- Adagas sao rapidas e leves, ideais para ataques furtivos (que causam dano extra ao atacar
+  sem ser visto).
+- Arcos permitem atacar a distancia; as flechas sao consumidas como municao e podem ser recuperadas.
+
+ARMAS DAEDRICAS
+- Sao as armas nao-magicas mais poderosas do jogo, forjadas com Coracao de Ebano e ingredientes
+  daedricos na forja, exigindo a vantagem de Ferraria Daedrica.
+- Reconheciveis pelo visual sombrio e avermelhado, sao raras e extremamente valiosas.
+- Aparecem no estoque de comerciantes apenas em niveis altos de personagem.
+
+TOMOS DE MAGIA
+- Tomos de Magia (spell books) ensinam feiticos ao serem lidos; depois de aprender, o feitico
+  fica disponivel para ser conjurado.
+- As escolas de magia incluem Destruicao (dano), Restauracao (cura), Conjuracao (invocar aliados),
+  Alteracao (utilidade) e Ilusao (controle mental).
+- Feiticos mais poderosos, como Bola de Fogo, custam mais ouro e exigem mais magicka.
+
+ARMADURAS
+- Armadura leve (como couro) mantem voce silencioso e rapido - preferida por arqueiros e ladinos.
+- Armadura pesada (como ferro) oferece mais protecao ao custo de peso - preferida por guerreiros.
+- Escudos permitem bloquear ataques; bloqueios no tempo certo podem atordoar inimigos.
+
+POCOES
+- Pocoes de cura restauram saude; de magicka restauram energia magica; de vigor restauram a
+  energia usada para correr e dar golpes fortes.
+
+GEMAS ESPIRITUAIS
+- Gemas espirituais armazenam almas capturadas usadas para alimentar o Encantamento.
+- Uma Gema Espiritual Comum guarda uma alma de tamanho comum, suficiente para encantamentos modestos.
+
+DIVERSOS E UTILIDADE
+- Gazuas sao usadas para abrir bauzinhos e portas trancadas; podem quebrar se voce forcar.
+- Tochas iluminam masmorras escuras e afastam algumas criaturas.
+
+MATERIAIS
+- Lingotes de Ferro e Tiras de Couro sao materiais de fabricacao usados em forjas e bancadas de
+  curtume para a Ferraria.
+
+COMIDA E BEBIDA
+- Queijo, pao, paozinhos doces, vinho e hidromel sao a comida comum de Skyrim.
+- A comida restaura um pouco de saude e e um saque barato e saboroso.
+- O "paozinho doce" (sweet roll) e uma piada recorrente na serie Elder Scrolls.
+
+MOEDA
+- O septim (tambem chamado de ouro ou moeda) e a moeda padrao de Skyrim.
+- Os precos variam conforme sua habilidade de Labia, vantagens e o ouro disponivel do comerciante.
