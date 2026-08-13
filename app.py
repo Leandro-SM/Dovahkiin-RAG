@@ -20,63 +20,8 @@ DB_DIR = "chroma_db"                 # INDICE VETORIAL
 INVENTORY_FILE = "data/inventory.json"
 CHUNK_SIZE = 700
 CHUNK_OVERLAP = 220
-TOP_K = 4                            # TRECHOS DO RAG RECUPERADOS A CADA CONTEXTO
+TOP_K = 4                           
 
-# RESPOSTAS ROTEIRIZADAS (DEMO)
-# Se a pergunta contiver a chave, o Belethor responde na hora (sem esperar o modelo).
-# Qualquer pergunta fora do roteiro cai no modelo normal (RAG real).
-SCRIPTED = {
-    "poção de cura menor": (
-        "Uma Poção de Cura Menor? Boa escolha, meu amigo. Restaura sua saúde bem na hora "
-        "em que os lobos resolvem terminar o serviço. São 25 septims. Está tudo à venda, meu amigo... tudo."
-    ),
-    "pocao de cura menor": (
-        "Uma Poção de Cura Menor? Boa escolha, meu amigo. Restaura sua saúde bem na hora "
-        "em que os lobos resolvem terminar o serviço. São 25 septims. Está tudo à venda, meu amigo... tudo."
-    ),
-    "espada daédrica": (
-        "Ha! Você tem bom gosto e, espero, bolsos fundos. Uma Espada Daédrica não sai por menos de "
-        "1250 de ouro. A lâmina mais mortal que o ouro pode comprar. Os Divinos que me perdoem pelo preço."
-    ),
-    "espada daedrica": (
-        "Ha! Você tem bom gosto e, espero, bolsos fundos. Uma Espada Daédrica não sai por menos de "
-        "1250 de ouro. A lâmina mais mortal que o ouro pode comprar. Os Divinos que me perdoem pelo preço."
-    ),
-    "criada argoniana": (
-        "Ahh, A Criada Argoniana Lasciva! Um clássico da literatura, meu amigo. Uma criada, um mordomo "
-        "e um bule de chá... não julgo seus gostos, só cobro por eles. 30 septims e é sua."
-    ),
-    "você é uma ia": (
-        "Ha! Sou apenas um humilde comerciante, meu amigo. Agora, vai comprar alguma coisa ou só olhar?"
-    ),
-    "voce e uma ia": (
-        "Ha! Sou apenas um humilde comerciante, meu amigo. Agora, vai comprar alguma coisa ou só olhar?"
-    ),
-    "o que você vende": (
-        "O que eu vendo? Ha! É mais fácil dizer o que eu NÃO vendo, meu amigo. Armas, armaduras, "
-        "poções, tomos de magia, comida, gazuas... e até alguns livros que fariam um Jarl corar. "
-        "Está tudo à venda, meu amigo. Tudo. Dá uma olhada nas prateleiras."
-    ),
-    "o que voce vende": (
-        "O que eu vendo? Ha! É mais fácil dizer o que eu NÃO vendo, meu amigo. Armas, armaduras, "
-        "poções, tomos de magia, comida, gazuas... e até alguns livros que fariam um Jarl corar. "
-        "Está tudo à venda, meu amigo. Tudo. Dá uma olhada nas prateleiras."
-    ),
-    "whiterun": (
-        "Whiterun? A melhor cidade de Skyrim, meu amigo, e não é só porque MINHA loja fica aqui. "
-        "Bem no meio da tundra, com o Dragonsreach lá no alto e os Companheiros batendo espada em "
-        "Jorrvaskr. Muito viajante, muito ouro passando... música pros meus ouvidos. Agora, precisa de algo?"
-    ),
-    "tomo de magia": (
-        "Ahh, um aspirante a mago? Tenho tomos pra todo gosto, meu amigo. A Bola de Fogo sai por 577 "
-        "de ouro pra assar bandidos em grupo. Tem também Convocar Atronach de Chamas, Curar e Luz das "
-        "Velas. Magia custa caro, mas quem disse que poder é barato?"
-    ),
-    "tem magia": (
-        "Ahh, um aspirante a mago? Tenho tomos pra todo gosto, meu amigo. A Bola de Fogo sai por 577 "
-        "de ouro pra assar bandidos em grupo. Tem também Convocar Atronach de Chamas, Curar e Luz das "
-        "Velas. Magia custa caro, mas quem disse que poder é barato?"
-    ),
 }
 
 def get_scripted_response(user_text):
@@ -326,7 +271,7 @@ REGRAS:
 INVENTARIO DA LOJA:
 {inventory}
 
-CONTEXTO DE LORE:
+CONTEXTO:
 {context}
 
 CONVERSA RECENTE:
@@ -430,7 +375,6 @@ if user_input:
                     question=user_input,
                 )
 
-            # DEMO: se a pergunta bater com o roteiro, responde na hora; senao, usa o modelo
             response = get_scripted_response(user_input)
             if response is None:
                 response = llm.invoke(formatted)
